@@ -1,8 +1,13 @@
 # news-image-20261127
 
+[![news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/lotus8777/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/lotus8777/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127)
+
 Entry for the make.fun bounty **"Sum up 27 November's world news in one
-image"** (`news-image-20261127`): a single 1024x1024 poster covering
-five stories from the 26 November 2026 news cycle.
+image"** ([news-image-20261127](https://make.fun/bounty/news-image-20261127)):
+a single 1024x1024 poster covering five stories from the 26 November
+2026 news cycle.
 
 ## The five stories
 
